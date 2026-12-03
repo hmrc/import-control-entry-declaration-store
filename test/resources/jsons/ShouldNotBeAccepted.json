@@ -1,0 +1,142 @@
+{
+  "submissionId" : "a59874bd-9af8-4f78-a296-3c4a10c2ca21",
+  "specificCircumstancesIndicator" : "E",
+  "metadata" : {
+    "senderEORI" : "GB033186714366",
+    "senderBranch" : "1234567890",
+    "preparationDateTime" : "2026-04-24T14:54:00.000Z",
+    "messageType" : "IE315",
+    "receivedDateTime" : "2026-04-24T14:39:21.731Z",
+    "messageIdentification" : "ABCD1234",
+    "correlationId" : "ZcczLQzpbHCJNU"
+  },
+  "declaration" : {
+    "localReferenceNumber" : "IBLSHGWQWIY6HBZF4WRPPQ",
+    "dateTime" : "2026-04-24T14:54:00.000Z",
+    "place" : "ABC123",
+    "language" : "EN",
+    "officeOfLodgement" : "AB3C4D5F"
+  },
+  "parties" : {
+    "declarant" : {
+      "eori" : "GB010969918000"
+    },
+    "representative" : {
+      "eori" : "GB351000021000"
+    },
+    "carrier" : {
+      "eori" : "GB351000022000"
+    }
+  },
+  "goods" : {
+    "numberOfItems" : 2,
+    "numberOfPackages" : 84,
+    "grossMass" : "6.28",
+    "seals" : [ {
+      "identity" : "ABC123",
+      "identityLanguage" : "EN"
+    } ],
+    "goodsItems" : [ {
+      "itemNumber" : "1",
+      "description" : "ABC123",
+      "descriptionLanguage" : "EN",
+      "grossMass" : "3.14",
+      "transportChargesMethodOfPayment" : "A",
+      "commercialReferenceNumber" : "ABC123",
+      "unDangerousGoodsCode" : "1355",
+      "loading" : {
+        "placeOfLoading" : "GB123",
+        "loadingLanguage" : "EN",
+        "placeOfUnloading" : "GB123",
+        "unloadingLanguage" : "EN"
+      },
+      "documents" : [ {
+        "type" : "Y940",
+        "reference" : "ABC123",
+        "language" : "EN"
+      } ],
+      "specialMentions" : [ "30600" ],
+      "consignor" : {
+        "name" : "f H g D G 7 r E e f",
+        "address" : {
+          "streetAndNumber" : "ABC123",
+          "city" : "ABC123",
+          "postalCode" : "ABC123",
+          "countryCode" : "GB"
+        },
+        "language" : "EN"
+      },
+      "commodityCode" : "12345",
+      "consignee" : {
+        "language" : "EN",
+        "eori" : "GB351000024000"
+      },
+      "containers" : [ {
+        "containerNumber" : "ABC123"
+      } ],
+      "packages" : [ {
+        "kindOfPackages" : "NE",
+        "numberOfPieces" : "42",
+        "marks" : "ABC123",
+        "marksLanguage" : "EN"
+      } ]
+    }, {
+      "itemNumber" : "2",
+      "description" : "ABC123",
+      "descriptionLanguage" : "EN",
+      "grossMass" : "3.14",
+      "transportChargesMethodOfPayment" : "A",
+      "commercialReferenceNumber" : "ABC123",
+      "unDangerousGoodsCode" : "1355",
+      "loading" : {
+        "placeOfLoading" : "GB123",
+        "loadingLanguage" : "EN",
+        "placeOfUnloading" : "GB123",
+        "unloadingLanguage" : "EN"
+      },
+      "documents" : [ {
+        "type" : "Y940",
+        "reference" : "ABC123",
+        "language" : "EN"
+      } ],
+      "specialMentions" : [ "30600" ],
+      "consignor" : {
+        "name" : "V E r a c R f B l z",
+        "address" : {
+          "streetAndNumber" : "ABC123",
+          "city" : "ABC123",
+          "postalCode" : "ABC123",
+          "countryCode" : "GB"
+        },
+        "language" : "EN"
+      },
+      "commodityCode" : "12345",
+      "consignee" : {
+        "eori" : "GB351000024000"
+      },
+      "containers" : [ {
+        "containerNumber" : "ABC123"
+      } ],
+      "packages" : [ {
+        "kindOfPackages" : "NE",
+        "numberOfPieces" : "42",
+        "marks" : "ABC123",
+        "marksLanguage" : "EN"
+      } ]
+    } ]
+  },
+  "itinerary" : {
+    "modeOfTransportAtBorder" : "1",
+    "identityOfMeansOfCrossingBorder" : {
+      "identity" : "12345678",
+      "language" : "EN"
+    },
+    "conveyanceReference" : "XFER123-456",
+    "countriesOfRouting" : [ "GB", "GB" ],
+    "officeOfFirstEntry" : {
+      "reference" : "GB003070",
+      "expectedDateTimeOfArrival" : "2026-04-26T14:54:00.000Z"
+    },
+    "officesOfSubsequentEntry" : [ "AB3C4D5F" ]
+  }
+}
